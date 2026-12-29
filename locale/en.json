@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dsh-model-dispatcher",
+    "description": "Assigns each subagent task to a model by type or team role, so several models collaborate on your work: the delegation description and first prompt are matched against ordered keyword rules, and the first hit selects that model for the child's first step. You can also route by team role with a [role:name] tag, pin one subagent to a specific model with a [model:model] tag, and round-robin several models within one rule or role. Automatically scans every model registered on this machine (official and local alike) and adapts live as models change. Also retries the primary provider on 5xx errors through a configured fallback chain. Rules, roles, and fallbacks are editable in Settings."
+  }
+}
