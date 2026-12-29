@@ -1,8 +1,8 @@
 # DSH Model Dispatcher (dsh-model-dispatcher)
 
-A DSH (DeepSeek Harness) host plugin that **dispatches parallel subagent tasks to different models by task type or team role**, letting several models collaborate on your work, with primary-route failover included. It also lets you route by team role with a `[role:name]` tag, pin a single subagent to an exact model with a `[model:model]` tag, and round-robin several models within one rule/role. It turns the personal `model-failover` profile script into an installable, configurable standard plugin.
+> Designed by Jim Ding
 
-> Designed by **Jim Ding**
+A DSH (DeepSeek Harness) host plugin that **dispatches parallel subagent tasks to different models by task type or team role**, letting several models collaborate on your work, with primary-route failover included. It also lets you route by team role with a `[role:name]` tag, pin a single subagent to an exact model with a `[model:model]` tag, and round-robin several models within one rule/role. It turns the personal `model-failover` profile script into an installable, configurable standard plugin.
 
 ## What it does
 
@@ -154,4 +154,4 @@ official:
 
 ## License
 
-MIT
+MITNC-1.0

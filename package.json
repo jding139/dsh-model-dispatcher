@@ -10,9 +10,9 @@
     "model-routing",
     "failover"
   ],
-  "license": "MIT",
+  "license": "MITNC-1.0",
   "contributors": [
-    "丁进明"
+    "jding139"
   ],
   "engines": {
     "dsh": ">=0.2.2-rc.5"
